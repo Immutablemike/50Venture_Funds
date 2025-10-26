@@ -1,0 +1,766 @@
+{
+  "vc_name": "Backed VC",
+  "website": "https://backed.vc",
+  "timestamp": "2025-10-26T13:56:16.696318",
+  "pages_analyzed": [
+    {
+      "page_name": "Home Page",
+      "url": "https://backed.vc",
+      "accessible": true,
+      "forms": [
+        {
+          "form_id": "Home Page_form_0",
+          "action": null,
+          "method": "post",
+          "encoding": null,
+          "fields": [
+            {
+              "tag": "input",
+              "type": "hidden",
+              "name": "post_id",
+              "id": null,
+              "placeholder": null,
+              "required": false,
+              "value": "83",
+              "maxlength": null,
+              "pattern": null,
+              "autocomplete": null
+            },
+            {
+              "tag": "input",
+              "type": "hidden",
+              "name": "form_id",
+              "id": null,
+              "placeholder": null,
+              "required": false,
+              "value": "09b7c55",
+              "maxlength": null,
+              "pattern": null,
+              "autocomplete": null
+            },
+            {
+              "tag": "input",
+              "type": "hidden",
+              "name": "referer_title",
+              "id": null,
+              "placeholder": null,
+              "required": false,
+              "value": "Travizory: Redefining Border Security Worldwide - Backed.VC",
+              "maxlength": null,
+              "pattern": null,
+              "autocomplete": null
+            },
+            {
+              "tag": "input",
+              "type": "hidden",
+              "name": "queried_id",
+              "id": null,
+              "placeholder": null,
+              "required": false,
+              "value": "80210",
+              "maxlength": null,
+              "pattern": null,
+              "autocomplete": null
+            },
+            {
+              "tag": "input",
+              "type": "email",
+              "name": "form_fields[email]",
+              "id": "form-field-email",
+              "placeholder": "Email Address",
+              "required": true,
+              "value": null,
+              "maxlength": null,
+              "pattern": null,
+              "autocomplete": null,
+              "label": "Email"
+            }
+          ],
+          "buttons": [
+            {
+              "type": "submit",
+              "text": "Submit",
+              "value": null,
+              "name": null
+            }
+          ],
+          "validation_rules": [
+            "HTML5 required fields"
+          ]
+        }
+      ],
+      "emails": [],
+      "submission_instructions": [
+        "NAVIGATE\n\nOUR ETHOS\nOUR INVESTMENTS\nOUR STORIES\nOUR EVENTS\nOUR PEOPLE\n\nPORTALS\n\nTALENT PORTAL\n\nPRESS & MEDIA\n\nMEDIA KIT\n6 CAVENDISH SQUARE LONDON W1G 0PD, UK\n\nNEWSLETTER\n\nGET OUR NEWS, EVENTS, OPPORTUNITIES AND SECRETS STRAIGHT TO YOUR INBOX\n\nSIGN UP\nEmail\nSubmit\n\nSOCIAL\n\nLinkedin-in\n \nTwitter\n \nInstagram\n \nMedium-m\n \nYoutube\nBuilt by WildPress\n*\n*\n*\n*\n*\n*\n*\n*\n*\n*\n*\n*\n*\n*\n*\nPRIVACY POLICY\nFCA REGULATIONS\nCODE OF CONDUCT\n\u00a9 BACKED LLP 2024"
+      ],
+      "key_content": "Skip to content\nETHOS\nINVESTMENTS\nSTORIES\nEVENTS\nPEOPLE\nWE've gOT\nyOuR bACK\nOUR ETHOS\nOUR WORK IS GUIDED BY THREE\nHUMAN-CENTRIC\nPRINCIPLES\n01.\nWe back founders over markets.\nEvery time.\nInvestors like to fantasise about the future, but founders forge it. That\u2019s why we\u2019ve followed some of Europe\u2019s boldest entrepreneurs to every frontier from Cellular Agriculture to next-gen Popular Entertainment. Discover how we work here.\n03.\nIt\u2019s not our portfolio. It\u2019s our community.\n\nAnd from the moment we partner up, it\u2019s your community too. A group of exceptional operators, innovators, tech optimists, investors and pirates. We\u2019ve all got your back on this beautiful, messy, wild ride. Meet the gang here.\n\nNAVIGATE\n\nOUR ETHOS\nOUR INVESTMENTS\nOUR STORIES\nOUR EVENTS\nOUR PEOPLE\n\nPORTALS\n\nTALENT PORTAL\n\nPRESS & MEDIA\n\nMEDIA KIT\n6 CAVENDISH SQUARE LONDON W1G 0PD, UK\n\nNEWSLETTER\n\nGET OUR NEWS, EVENTS, OPPORTUNITIES AND SECRETS STRAIGHT TO YOUR INBOX\n\nSIGN UP\nEmail\nSubmit\n\nSOCIAL\n\nLinkedin-in\n \nTwitter\n \nInstagram\n \nMedium-m\n \nYoutube\nBuilt by WildPress\n*\n*\n*\n*\n*\n*\n*\n*\n*\n*\n*\n*\n*\n*\n*\nPRIVACY POLICY\nFCA REGULATIONS\nCODE OF CONDUCT\n\u00a9 BACKED LLP 2024"
+    },
+    {
+      "page_name": "Team Page",
+      "url": "https://backed.vc/team",
+      "accessible": false,
+      "error": "Page.goto: net::ERR_ABORTED at https://backed.vc/team\nCall log:\n  - navigating to \"https://backed.vc/team\", waiting until \"networkidle\"\n"
+    },
+    {
+      "page_name": "About Page",
+      "url": "https://backed.vc/about",
+      "accessible": true,
+      "forms": [
+        {
+          "form_id": "About Page_form_0",
+          "action": null,
+          "method": "post",
+          "encoding": null,
+          "fields": [
+            {
+              "tag": "input",
+              "type": "hidden",
+              "name": "post_id",
+              "id": null,
+              "placeholder": null,
+              "required": false,
+              "value": "83",
+              "maxlength": null,
+              "pattern": null,
+              "autocomplete": null
+            },
+            {
+              "tag": "input",
+              "type": "hidden",
+              "name": "form_id",
+              "id": null,
+              "placeholder": null,
+              "required": false,
+              "value": "09b7c55",
+              "maxlength": null,
+              "pattern": null,
+              "autocomplete": null
+            },
+            {
+              "tag": "input",
+              "type": "hidden",
+              "name": "referer_title",
+              "id": null,
+              "placeholder": null,
+              "required": false,
+              "value": "Travizory: Redefining Border Security Worldwide - Backed.VC",
+              "maxlength": null,
+              "pattern": null,
+              "autocomplete": null
+            },
+            {
+              "tag": "input",
+              "type": "hidden",
+              "name": "queried_id",
+              "id": null,
+              "placeholder": null,
+              "required": false,
+              "value": "80210",
+              "maxlength": null,
+              "pattern": null,
+              "autocomplete": null
+            },
+            {
+              "tag": "input",
+              "type": "email",
+              "name": "form_fields[email]",
+              "id": "form-field-email",
+              "placeholder": "Email Address",
+              "required": true,
+              "value": null,
+              "maxlength": null,
+              "pattern": null,
+              "autocomplete": null,
+              "label": "Email"
+            }
+          ],
+          "buttons": [
+            {
+              "type": "submit",
+              "text": "Submit",
+              "value": null,
+              "name": null
+            }
+          ],
+          "validation_rules": [
+            "HTML5 required fields"
+          ]
+        }
+      ],
+      "emails": [],
+      "submission_instructions": [
+        "NAVIGATE\n\nOUR ETHOS\nOUR INVESTMENTS\nOUR STORIES\nOUR EVENTS\nOUR PEOPLE\n\nPORTALS\n\nTALENT PORTAL\n\nPRESS & MEDIA\n\nMEDIA KIT\n6 CAVENDISH SQUARE LONDON W1G 0PD, UK\n\nNEWSLETTER\n\nGET OUR NEWS, EVENTS, OPPORTUNITIES AND SECRETS STRAIGHT TO YOUR INBOX\n\nSIGN UP\nEmail\nSubmit\n\nSOCIAL\n\nLinkedin-in\n \nTwitter\n \nInstagram\n \nMedium-m\n \nYoutube\nBuilt by WildPress\n*\n*\n*\n*\n*\n*\n*\n*\n*\n*\n*\n*\n*\n*\n*\nPRIVACY POLICY\nFCA REGULATIONS\nCODE OF CONDUCT\n\u00a9 BACKED LLP 2024"
+      ],
+      "key_content": "Skip to content\nETHOS\nINVESTMENTS\nSTORIES\nEVENTS\nPEOPLE\nWE've gOT\nyOuR bACK\nOUR ETHOS\nOUR WORK IS GUIDED BY THREE\nHUMAN-CENTRIC\nPRINCIPLES\n01.\nWe back founders over markets.\nEvery time.\nInvestors like to fantasise about the future, but founders forge it. That\u2019s why we\u2019ve followed some of Europe\u2019s boldest entrepreneurs to every frontier from Cellular Agriculture to next-gen Popular Entertainment. Discover how we work here.\n03.\nIt\u2019s not our portfolio. It\u2019s our community.\n\nAnd from the moment we partner up, it\u2019s your community too. A group of exceptional operators, innovators, tech optimists, investors and pirates. We\u2019ve all got your back on this beautiful, messy, wild ride. Meet the gang here.\n\nNAVIGATE\n\nOUR ETHOS\nOUR INVESTMENTS\nOUR STORIES\nOUR EVENTS\nOUR PEOPLE\n\nPORTALS\n\nTALENT PORTAL\n\nPRESS & MEDIA\n\nMEDIA KIT\n6 CAVENDISH SQUARE LONDON W1G 0PD, UK\n\nNEWSLETTER\n\nGET OUR NEWS, EVENTS, OPPORTUNITIES AND SECRETS STRAIGHT TO YOUR INBOX\n\nSIGN UP\nEmail\nSubmit\n\nSOCIAL\n\nLinkedin-in\n \nTwitter\n \nInstagram\n \nMedium-m\n \nYoutube\nBuilt by WildPress\n*\n*\n*\n*\n*\n*\n*\n*\n*\n*\n*\n*\n*\n*\n*\nPRIVACY POLICY\nFCA REGULATIONS\nCODE OF CONDUCT\n\u00a9 BACKED LLP 2024"
+    },
+    {
+      "page_name": "Contact Page",
+      "url": "https://backed.vc/contact",
+      "accessible": true,
+      "forms": [
+        {
+          "form_id": "Contact Page_form_0",
+          "action": null,
+          "method": "post",
+          "encoding": null,
+          "fields": [
+            {
+              "tag": "input",
+              "type": "hidden",
+              "name": "post_id",
+              "id": null,
+              "placeholder": null,
+              "required": false,
+              "value": "83",
+              "maxlength": null,
+              "pattern": null,
+              "autocomplete": null
+            },
+            {
+              "tag": "input",
+              "type": "hidden",
+              "name": "form_id",
+              "id": null,
+              "placeholder": null,
+              "required": false,
+              "value": "09b7c55",
+              "maxlength": null,
+              "pattern": null,
+              "autocomplete": null
+            },
+            {
+              "tag": "input",
+              "type": "hidden",
+              "name": "referer_title",
+              "id": null,
+              "placeholder": null,
+              "required": false,
+              "value": "Travizory: Redefining Border Security Worldwide - Backed.VC",
+              "maxlength": null,
+              "pattern": null,
+              "autocomplete": null
+            },
+            {
+              "tag": "input",
+              "type": "hidden",
+              "name": "queried_id",
+              "id": null,
+              "placeholder": null,
+              "required": false,
+              "value": "80210",
+              "maxlength": null,
+              "pattern": null,
+              "autocomplete": null
+            },
+            {
+              "tag": "input",
+              "type": "email",
+              "name": "form_fields[email]",
+              "id": "form-field-email",
+              "placeholder": "Email Address",
+              "required": true,
+              "value": null,
+              "maxlength": null,
+              "pattern": null,
+              "autocomplete": null,
+              "label": "Email"
+            }
+          ],
+          "buttons": [
+            {
+              "type": "submit",
+              "text": "Submit",
+              "value": null,
+              "name": null
+            }
+          ],
+          "validation_rules": [
+            "HTML5 required fields"
+          ]
+        }
+      ],
+      "emails": [],
+      "submission_instructions": [
+        "NAVIGATE\n\nOUR ETHOS\nOUR INVESTMENTS\nOUR STORIES\nOUR EVENTS\nOUR PEOPLE\n\nPORTALS\n\nTALENT PORTAL\n\nPRESS & MEDIA\n\nMEDIA KIT\n6 CAVENDISH SQUARE LONDON W1G 0PD, UK\n\nNEWSLETTER\n\nGET OUR NEWS, EVENTS, OPPORTUNITIES AND SECRETS STRAIGHT TO YOUR INBOX\n\nSIGN UP\nEmail\nSubmit\n\nSOCIAL\n\nLinkedin-in\n \nTwitter\n \nInstagram\n \nMedium-m\n \nYoutube\nBuilt by WildPress\n*\n*\n*\n*\n*\n*\n*\n*\n*\n*\n*\n*\n*\n*\n*\nPRIVACY POLICY\nFCA REGULATIONS\nCODE OF CONDUCT\n\u00a9 BACKED LLP 2024",
+        "PITCH-IN PEOPLE WORKSHOP"
+      ],
+      "key_content": "Skip to content\nETHOS\nINVESTMENTS\nSTORIES\nEVENTS\nPEOPLE\nWE've gOT\nyOuR bACK\nOUR ETHOS\nOUR WORK IS GUIDED BY THREE\nHUMAN-CENTRIC\nPRINCIPLES\n01.\nWe back founders over markets.\nEvery time.\nInvestors like to fantasise about the future, but founders forge it. That\u2019s why we\u2019ve followed some of Europe\u2019s boldest entrepreneurs to every frontier from Cellular Agriculture to next-gen Popular Entertainment. Discover how we work here.\n02.\nYou are your company\u2019s most important asset.\n\nThis is especially true at Seed. Even at the edges of DeepTech, the people you hire and the culture you foster will disproportionately define your future success. That\u2019s why we focus on helping our founders scale as leaders.\n\nJAMES FIELD (LABGENIUS). PITCH-IN PEOPLE WORKSHOP. LONDON.\nEMMA (ENTERPRISE ALUMNI) & PAUL (THOUGHT MACHINE). BACKED FAMILY DINNER. LONDON\n03.\nIt\u2019s not our portfolio. It\u2019s our community.\n\nAnd from the moment we partner up, it\u2019s your community too. A group of exceptional operators, innovators, tech optimists, investors and pirates. We\u2019ve all got your back on this beautiful, messy, wild ride. Meet the gang here.\n\nNAVIGATE\n\nOUR ETHOS\nOUR INVESTMENTS\nOUR STORIES\nOUR EVENTS\nOUR PEOPLE\n\nPORTALS\n\nTALENT PORTAL\n\nPRESS & MEDIA\n\nMEDIA KIT\n6 CAVENDISH SQUARE LONDON W1G 0PD, UK\n\nNEWSLETTER\n\nGET OUR NEWS, EVENTS, OPPORTUNITIES AND SECRETS STRAIGHT TO YOUR INBOX\n\nSIGN UP\nEmail\nSubmit\n\nSOCIAL\n\nLinkedin-in\n \nTwitter\n \nInstagram\n \nMedium-m\n \nYoutube\nBuilt by WildPress\n*\n*\n*\n*\n*\n*\n*\n*\n*\n*\n*\n*\n*\n*\n*\nPRIVACY POLICY\nFCA REGULATIONS\nCODE OF CONDUCT\n\u00a9 BACKED LLP 2024"
+    },
+    {
+      "page_name": "Apply Page",
+      "url": "https://backed.vc/apply",
+      "accessible": true,
+      "forms": [
+        {
+          "form_id": "Apply Page_form_0",
+          "action": null,
+          "method": "post",
+          "encoding": null,
+          "fields": [
+            {
+              "tag": "input",
+              "type": "hidden",
+              "name": "post_id",
+              "id": null,
+              "placeholder": null,
+              "required": false,
+              "value": "83",
+              "maxlength": null,
+              "pattern": null,
+              "autocomplete": null
+            },
+            {
+              "tag": "input",
+              "type": "hidden",
+              "name": "form_id",
+              "id": null,
+              "placeholder": null,
+              "required": false,
+              "value": "09b7c55",
+              "maxlength": null,
+              "pattern": null,
+              "autocomplete": null
+            },
+            {
+              "tag": "input",
+              "type": "hidden",
+              "name": "referer_title",
+              "id": null,
+              "placeholder": null,
+              "required": false,
+              "value": "Travizory: Redefining Border Security Worldwide - Backed.VC",
+              "maxlength": null,
+              "pattern": null,
+              "autocomplete": null
+            },
+            {
+              "tag": "input",
+              "type": "hidden",
+              "name": "queried_id",
+              "id": null,
+              "placeholder": null,
+              "required": false,
+              "value": "80210",
+              "maxlength": null,
+              "pattern": null,
+              "autocomplete": null
+            },
+            {
+              "tag": "input",
+              "type": "email",
+              "name": "form_fields[email]",
+              "id": "form-field-email",
+              "placeholder": "Email Address",
+              "required": true,
+              "value": null,
+              "maxlength": null,
+              "pattern": null,
+              "autocomplete": null,
+              "label": "Email"
+            }
+          ],
+          "buttons": [
+            {
+              "type": "submit",
+              "text": "Submit",
+              "value": null,
+              "name": null
+            }
+          ],
+          "validation_rules": [
+            "HTML5 required fields"
+          ]
+        }
+      ],
+      "emails": [],
+      "submission_instructions": [
+        "NAVIGATE\n\nOUR ETHOS\nOUR INVESTMENTS\nOUR STORIES\nOUR EVENTS\nOUR PEOPLE\n\nPORTALS\n\nTALENT PORTAL\n\nPRESS & MEDIA\n\nMEDIA KIT\n6 CAVENDISH SQUARE LONDON W1G 0PD, UK\n\nNEWSLETTER\n\nGET OUR NEWS, EVENTS, OPPORTUNITIES AND SECRETS STRAIGHT TO YOUR INBOX\n\nSIGN UP\nEmail\nSubmit\n\nSOCIAL\n\nLinkedin-in\n \nTwitter\n \nInstagram\n \nMedium-m\n \nYoutube\nBuilt by WildPress\n*\n*\n*\n*\n*\n*\n*\n*\n*\n*\n*\n*\n*\n*\n*\nPRIVACY POLICY\nFCA REGULATIONS\nCODE OF CONDUCT\n\u00a9 BACKED LLP 2024",
+        "PITCH-IN PEOPLE WORKSHOP"
+      ],
+      "key_content": "Skip to content\nETHOS\nINVESTMENTS\nSTORIES\nEVENTS\nPEOPLE\nWE've gOT\nyOuR bACK\nOUR ETHOS\nOUR WORK IS GUIDED BY THREE\nHUMAN-CENTRIC\nPRINCIPLES\n01.\nWe back founders over markets.\nEvery time.\nInvestors like to fantasise about the future, but founders forge it. That\u2019s why we\u2019ve followed some of Europe\u2019s boldest entrepreneurs to every frontier from Cellular Agriculture to next-gen Popular Entertainment. Discover how we work here.\n02.\nYou are your company\u2019s most important asset.\n\nThis is especially true at Seed. Even at the edges of DeepTech, the people you hire and the culture you foster will disproportionately define your future success. That\u2019s why we focus on helping our founders scale as leaders.\n\nJAMES FIELD (LABGENIUS). PITCH-IN PEOPLE WORKSHOP. LONDON.\n03.\nIt\u2019s not our portfolio. It\u2019s our community.\n\nAnd from the moment we partner up, it\u2019s your community too. A group of exceptional operators, innovators, tech optimists, investors and pirates. We\u2019ve all got your back on this beautiful, messy, wild ride. Meet the gang here.\n\nNAVIGATE\n\nOUR ETHOS\nOUR INVESTMENTS\nOUR STORIES\nOUR EVENTS\nOUR PEOPLE\n\nPORTALS\n\nTALENT PORTAL\n\nPRESS & MEDIA\n\nMEDIA KIT\n6 CAVENDISH SQUARE LONDON W1G 0PD, UK\n\nNEWSLETTER\n\nGET OUR NEWS, EVENTS, OPPORTUNITIES AND SECRETS STRAIGHT TO YOUR INBOX\n\nSIGN UP\nEmail\nSubmit\n\nSOCIAL\n\nLinkedin-in\n \nTwitter\n \nInstagram\n \nMedium-m\n \nYoutube\nBuilt by WildPress\n*\n*\n*\n*\n*\n*\n*\n*\n*\n*\n*\n*\n*\n*\n*\nPRIVACY POLICY\nFCA REGULATIONS\nCODE OF CONDUCT\n\u00a9 BACKED LLP 2024"
+    },
+    {
+      "page_name": "Portfolio Page",
+      "url": "https://backed.vc/portfolio",
+      "accessible": true,
+      "forms": [
+        {
+          "form_id": "Portfolio Page_form_0",
+          "action": null,
+          "method": "post",
+          "encoding": null,
+          "fields": [
+            {
+              "tag": "input",
+              "type": "hidden",
+              "name": "post_id",
+              "id": null,
+              "placeholder": null,
+              "required": false,
+              "value": "83",
+              "maxlength": null,
+              "pattern": null,
+              "autocomplete": null
+            },
+            {
+              "tag": "input",
+              "type": "hidden",
+              "name": "form_id",
+              "id": null,
+              "placeholder": null,
+              "required": false,
+              "value": "09b7c55",
+              "maxlength": null,
+              "pattern": null,
+              "autocomplete": null
+            },
+            {
+              "tag": "input",
+              "type": "hidden",
+              "name": "referer_title",
+              "id": null,
+              "placeholder": null,
+              "required": false,
+              "value": "Travizory: Redefining Border Security Worldwide - Backed.VC",
+              "maxlength": null,
+              "pattern": null,
+              "autocomplete": null
+            },
+            {
+              "tag": "input",
+              "type": "hidden",
+              "name": "queried_id",
+              "id": null,
+              "placeholder": null,
+              "required": false,
+              "value": "80210",
+              "maxlength": null,
+              "pattern": null,
+              "autocomplete": null
+            },
+            {
+              "tag": "input",
+              "type": "email",
+              "name": "form_fields[email]",
+              "id": "form-field-email",
+              "placeholder": "Email Address",
+              "required": true,
+              "value": null,
+              "maxlength": null,
+              "pattern": null,
+              "autocomplete": null,
+              "label": "Email"
+            }
+          ],
+          "buttons": [
+            {
+              "type": "submit",
+              "text": "Submit",
+              "value": null,
+              "name": null
+            }
+          ],
+          "validation_rules": [
+            "HTML5 required fields"
+          ]
+        }
+      ],
+      "emails": [],
+      "submission_instructions": [
+        "NAVIGATE\n\nOUR ETHOS\nOUR INVESTMENTS\nOUR STORIES\nOUR EVENTS\nOUR PEOPLE\n\nPORTALS\n\nTALENT PORTAL\n\nPRESS & MEDIA\n\nMEDIA KIT\n6 CAVENDISH SQUARE LONDON W1G 0PD, UK\n\nNEWSLETTER\n\nGET OUR NEWS, EVENTS, OPPORTUNITIES AND SECRETS STRAIGHT TO YOUR INBOX\n\nSIGN UP\nEmail\nSubmit\n\nSOCIAL\n\nLinkedin-in\n \nTwitter\n \nInstagram\n \nMedium-m\n \nYoutube\nBuilt by WildPress\n*\n*\n*\n*\n*\n*\n*\n*\n*\n*\n*\n*\n*\n*\n*\nPRIVACY POLICY\nFCA REGULATIONS\nCODE OF CONDUCT\n\u00a9 BACKED LLP 2024"
+      ],
+      "key_content": "Skip to content\nETHOS\nINVESTMENTS\nSTORIES\nEVENTS\nPEOPLE\nWE've gOT\nyOuR bACK\nOUR ETHOS\nOUR WORK IS GUIDED BY THREE\nHUMAN-CENTRIC\nPRINCIPLES\n01.\nWe back founders over markets.\nEvery time.\nInvestors like to fantasise about the future, but founders forge it. That\u2019s why we\u2019ve followed some of Europe\u2019s boldest entrepreneurs to every frontier from Cellular Agriculture to next-gen Popular Entertainment. Discover how we work here.\n03.\nIt\u2019s not our portfolio. It\u2019s our community.\n\nAnd from the moment we partner up, it\u2019s your community too. A group of exceptional operators, innovators, tech optimists, investors and pirates. We\u2019ve all got your back on this beautiful, messy, wild ride. Meet the gang here.\n\nNAVIGATE\n\nOUR ETHOS\nOUR INVESTMENTS\nOUR STORIES\nOUR EVENTS\nOUR PEOPLE\n\nPORTALS\n\nTALENT PORTAL\n\nPRESS & MEDIA\n\nMEDIA KIT\n6 CAVENDISH SQUARE LONDON W1G 0PD, UK\n\nNEWSLETTER\n\nGET OUR NEWS, EVENTS, OPPORTUNITIES AND SECRETS STRAIGHT TO YOUR INBOX\n\nSIGN UP\nEmail\nSubmit\n\nSOCIAL\n\nLinkedin-in\n \nTwitter\n \nInstagram\n \nMedium-m\n \nYoutube\nBuilt by WildPress\n*\n*\n*\n*\n*\n*\n*\n*\n*\n*\n*\n*\n*\n*\n*\nPRIVACY POLICY\nFCA REGULATIONS\nCODE OF CONDUCT\n\u00a9 BACKED LLP 2024"
+    },
+    {
+      "page_name": "Founders Page",
+      "url": "https://backed.vc/founders",
+      "accessible": true,
+      "forms": [
+        {
+          "form_id": "Founders Page_form_0",
+          "action": null,
+          "method": "post",
+          "encoding": null,
+          "fields": [
+            {
+              "tag": "input",
+              "type": "hidden",
+              "name": "post_id",
+              "id": null,
+              "placeholder": null,
+              "required": false,
+              "value": "83",
+              "maxlength": null,
+              "pattern": null,
+              "autocomplete": null
+            },
+            {
+              "tag": "input",
+              "type": "hidden",
+              "name": "form_id",
+              "id": null,
+              "placeholder": null,
+              "required": false,
+              "value": "09b7c55",
+              "maxlength": null,
+              "pattern": null,
+              "autocomplete": null
+            },
+            {
+              "tag": "input",
+              "type": "hidden",
+              "name": "referer_title",
+              "id": null,
+              "placeholder": null,
+              "required": false,
+              "value": "Travizory: Redefining Border Security Worldwide - Backed.VC",
+              "maxlength": null,
+              "pattern": null,
+              "autocomplete": null
+            },
+            {
+              "tag": "input",
+              "type": "hidden",
+              "name": "queried_id",
+              "id": null,
+              "placeholder": null,
+              "required": false,
+              "value": "80210",
+              "maxlength": null,
+              "pattern": null,
+              "autocomplete": null
+            },
+            {
+              "tag": "input",
+              "type": "email",
+              "name": "form_fields[email]",
+              "id": "form-field-email",
+              "placeholder": "Email Address",
+              "required": true,
+              "value": null,
+              "maxlength": null,
+              "pattern": null,
+              "autocomplete": null,
+              "label": "Email"
+            }
+          ],
+          "buttons": [
+            {
+              "type": "submit",
+              "text": "Submit",
+              "value": null,
+              "name": null
+            }
+          ],
+          "validation_rules": [
+            "HTML5 required fields"
+          ]
+        }
+      ],
+      "emails": [],
+      "submission_instructions": [
+        "NAVIGATE\n\nOUR ETHOS\nOUR INVESTMENTS\nOUR STORIES\nOUR EVENTS\nOUR PEOPLE\n\nPORTALS\n\nTALENT PORTAL\n\nPRESS & MEDIA\n\nMEDIA KIT\n6 CAVENDISH SQUARE LONDON W1G 0PD, UK\n\nNEWSLETTER\n\nGET OUR NEWS, EVENTS, OPPORTUNITIES AND SECRETS STRAIGHT TO YOUR INBOX\n\nSIGN UP\nEmail\nSubmit\n\nSOCIAL\n\nLinkedin-in\n \nTwitter\n \nInstagram\n \nMedium-m\n \nYoutube\nBuilt by WildPress\n*\n*\n*\n*\n*\n*\n*\n*\n*\n*\n*\n*\n*\n*\n*\nPRIVACY POLICY\nFCA REGULATIONS\nCODE OF CONDUCT\n\u00a9 BACKED LLP 2024"
+      ],
+      "key_content": "Skip to content\nETHOS\nINVESTMENTS\nSTORIES\nEVENTS\nPEOPLE\nWE've gOT\nyOuR bACK\nOUR ETHOS\nOUR WORK IS GUIDED BY THREE\nHUMAN-CENTRIC\nPRINCIPLES\n01.\nWe back founders over markets.\nEvery time.\nInvestors like to fantasise about the future, but founders forge it. That\u2019s why we\u2019ve followed some of Europe\u2019s boldest entrepreneurs to every frontier from Cellular Agriculture to next-gen Popular Entertainment. Discover how we work here.\n03.\nIt\u2019s not our portfolio. It\u2019s our community.\n\nAnd from the moment we partner up, it\u2019s your community too. A group of exceptional operators, innovators, tech optimists, investors and pirates. We\u2019ve all got your back on this beautiful, messy, wild ride. Meet the gang here.\n\nNAVIGATE\n\nOUR ETHOS\nOUR INVESTMENTS\nOUR STORIES\nOUR EVENTS\nOUR PEOPLE\n\nPORTALS\n\nTALENT PORTAL\n\nPRESS & MEDIA\n\nMEDIA KIT\n6 CAVENDISH SQUARE LONDON W1G 0PD, UK\n\nNEWSLETTER\n\nGET OUR NEWS, EVENTS, OPPORTUNITIES AND SECRETS STRAIGHT TO YOUR INBOX\n\nSIGN UP\nEmail\nSubmit\n\nSOCIAL\n\nLinkedin-in\n \nTwitter\n \nInstagram\n \nMedium-m\n \nYoutube\nBuilt by WildPress\n*\n*\n*\n*\n*\n*\n*\n*\n*\n*\n*\n*\n*\n*\n*\nPRIVACY POLICY\nFCA REGULATIONS\nCODE OF CONDUCT\n\u00a9 BACKED LLP 2024"
+    },
+    {
+      "page_name": "Pitch Page",
+      "url": "https://backed.vc/pitch",
+      "accessible": true,
+      "forms": [
+        {
+          "form_id": "Pitch Page_form_0",
+          "action": null,
+          "method": "post",
+          "encoding": null,
+          "fields": [
+            {
+              "tag": "input",
+              "type": "hidden",
+              "name": "post_id",
+              "id": null,
+              "placeholder": null,
+              "required": false,
+              "value": "83",
+              "maxlength": null,
+              "pattern": null,
+              "autocomplete": null
+            },
+            {
+              "tag": "input",
+              "type": "hidden",
+              "name": "form_id",
+              "id": null,
+              "placeholder": null,
+              "required": false,
+              "value": "09b7c55",
+              "maxlength": null,
+              "pattern": null,
+              "autocomplete": null
+            },
+            {
+              "tag": "input",
+              "type": "hidden",
+              "name": "referer_title",
+              "id": null,
+              "placeholder": null,
+              "required": false,
+              "value": "Travizory: Redefining Border Security Worldwide - Backed.VC",
+              "maxlength": null,
+              "pattern": null,
+              "autocomplete": null
+            },
+            {
+              "tag": "input",
+              "type": "hidden",
+              "name": "queried_id",
+              "id": null,
+              "placeholder": null,
+              "required": false,
+              "value": "80210",
+              "maxlength": null,
+              "pattern": null,
+              "autocomplete": null
+            },
+            {
+              "tag": "input",
+              "type": "email",
+              "name": "form_fields[email]",
+              "id": "form-field-email",
+              "placeholder": "Email Address",
+              "required": true,
+              "value": null,
+              "maxlength": null,
+              "pattern": null,
+              "autocomplete": null,
+              "label": "Email"
+            }
+          ],
+          "buttons": [
+            {
+              "type": "submit",
+              "text": "Submit",
+              "value": null,
+              "name": null
+            }
+          ],
+          "validation_rules": [
+            "HTML5 required fields"
+          ]
+        }
+      ],
+      "emails": [],
+      "submission_instructions": [
+        "NAVIGATE\n\nOUR ETHOS\nOUR INVESTMENTS\nOUR STORIES\nOUR EVENTS\nOUR PEOPLE\n\nPORTALS\n\nTALENT PORTAL\n\nPRESS & MEDIA\n\nMEDIA KIT\n6 CAVENDISH SQUARE LONDON W1G 0PD, UK\n\nNEWSLETTER\n\nGET OUR NEWS, EVENTS, OPPORTUNITIES AND SECRETS STRAIGHT TO YOUR INBOX\n\nSIGN UP\nEmail\nSubmit\n\nSOCIAL\n\nLinkedin-in\n \nTwitter\n \nInstagram\n \nMedium-m\n \nYoutube\nBuilt by WildPress\n*\n*\n*\n*\n*\n*\n*\n*\n*\n*\n*\n*\n*\n*\n*\nPRIVACY POLICY\nFCA REGULATIONS\nCODE OF CONDUCT\n\u00a9 BACKED LLP 2024"
+      ],
+      "key_content": "Skip to content\nETHOS\nINVESTMENTS\nSTORIES\nEVENTS\nPEOPLE\nWE've gOT\nyOuR bACK\nOUR ETHOS\nOUR WORK IS GUIDED BY THREE\nHUMAN-CENTRIC\nPRINCIPLES\n01.\nWe back founders over markets.\nEvery time.\nInvestors like to fantasise about the future, but founders forge it. That\u2019s why we\u2019ve followed some of Europe\u2019s boldest entrepreneurs to every frontier from Cellular Agriculture to next-gen Popular Entertainment. Discover how we work here.\n03.\nIt\u2019s not our portfolio. It\u2019s our community.\n\nAnd from the moment we partner up, it\u2019s your community too. A group of exceptional operators, innovators, tech optimists, investors and pirates. We\u2019ve all got your back on this beautiful, messy, wild ride. Meet the gang here.\n\nNAVIGATE\n\nOUR ETHOS\nOUR INVESTMENTS\nOUR STORIES\nOUR EVENTS\nOUR PEOPLE\n\nPORTALS\n\nTALENT PORTAL\n\nPRESS & MEDIA\n\nMEDIA KIT\n6 CAVENDISH SQUARE LONDON W1G 0PD, UK\n\nNEWSLETTER\n\nGET OUR NEWS, EVENTS, OPPORTUNITIES AND SECRETS STRAIGHT TO YOUR INBOX\n\nSIGN UP\nEmail\nSubmit\n\nSOCIAL\n\nLinkedin-in\n \nTwitter\n \nInstagram\n \nMedium-m\n \nYoutube\nBuilt by WildPress\n*\n*\n*\n*\n*\n*\n*\n*\n*\n*\n*\n*\n*\n*\n*\nPRIVACY POLICY\nFCA REGULATIONS\nCODE OF CONDUCT\n\u00a9 BACKED LLP 2024"
+    },
+    {
+      "page_name": "Submit Page",
+      "url": "https://backed.vc/submit",
+      "accessible": true,
+      "forms": [
+        {
+          "form_id": "Submit Page_form_0",
+          "action": null,
+          "method": "post",
+          "encoding": null,
+          "fields": [
+            {
+              "tag": "input",
+              "type": "hidden",
+              "name": "post_id",
+              "id": null,
+              "placeholder": null,
+              "required": false,
+              "value": "83",
+              "maxlength": null,
+              "pattern": null,
+              "autocomplete": null
+            },
+            {
+              "tag": "input",
+              "type": "hidden",
+              "name": "form_id",
+              "id": null,
+              "placeholder": null,
+              "required": false,
+              "value": "09b7c55",
+              "maxlength": null,
+              "pattern": null,
+              "autocomplete": null
+            },
+            {
+              "tag": "input",
+              "type": "hidden",
+              "name": "referer_title",
+              "id": null,
+              "placeholder": null,
+              "required": false,
+              "value": "Travizory: Redefining Border Security Worldwide - Backed.VC",
+              "maxlength": null,
+              "pattern": null,
+              "autocomplete": null
+            },
+            {
+              "tag": "input",
+              "type": "hidden",
+              "name": "queried_id",
+              "id": null,
+              "placeholder": null,
+              "required": false,
+              "value": "80210",
+              "maxlength": null,
+              "pattern": null,
+              "autocomplete": null
+            },
+            {
+              "tag": "input",
+              "type": "email",
+              "name": "form_fields[email]",
+              "id": "form-field-email",
+              "placeholder": "Email Address",
+              "required": true,
+              "value": null,
+              "maxlength": null,
+              "pattern": null,
+              "autocomplete": null,
+              "label": "Email"
+            }
+          ],
+          "buttons": [
+            {
+              "type": "submit",
+              "text": "Submit",
+              "value": null,
+              "name": null
+            }
+          ],
+          "validation_rules": [
+            "HTML5 required fields"
+          ]
+        }
+      ],
+      "emails": [],
+      "submission_instructions": [
+        "NAVIGATE\n\nOUR ETHOS\nOUR INVESTMENTS\nOUR STORIES\nOUR EVENTS\nOUR PEOPLE\n\nPORTALS\n\nTALENT PORTAL\n\nPRESS & MEDIA\n\nMEDIA KIT\n6 CAVENDISH SQUARE LONDON W1G 0PD, UK\n\nNEWSLETTER\n\nGET OUR NEWS, EVENTS, OPPORTUNITIES AND SECRETS STRAIGHT TO YOUR INBOX\n\nSIGN UP\nEmail\nSubmit\n\nSOCIAL\n\nLinkedin-in\n \nTwitter\n \nInstagram\n \nMedium-m\n \nYoutube\nBuilt by WildPress\n*\n*\n*\n*\n*\n*\n*\n*\n*\n*\n*\n*\n*\n*\n*\nPRIVACY POLICY\nFCA REGULATIONS\nCODE OF CONDUCT\n\u00a9 BACKED LLP 2024"
+      ],
+      "key_content": "Skip to content\nETHOS\nINVESTMENTS\nSTORIES\nEVENTS\nPEOPLE\nWE've gOT\nyOuR bACK\nOUR ETHOS\nOUR WORK IS GUIDED BY THREE\nHUMAN-CENTRIC\nPRINCIPLES\n01.\nWe back founders over markets.\nEvery time.\nInvestors like to fantasise about the future, but founders forge it. That\u2019s why we\u2019ve followed some of Europe\u2019s boldest entrepreneurs to every frontier from Cellular Agriculture to next-gen Popular Entertainment. Discover how we work here.\n03.\nIt\u2019s not our portfolio. It\u2019s our community.\n\nAnd from the moment we partner up, it\u2019s your community too. A group of exceptional operators, innovators, tech optimists, investors and pirates. We\u2019ve all got your back on this beautiful, messy, wild ride. Meet the gang here.\n\nNAVIGATE\n\nOUR ETHOS\nOUR INVESTMENTS\nOUR STORIES\nOUR EVENTS\nOUR PEOPLE\n\nPORTALS\n\nTALENT PORTAL\n\nPRESS & MEDIA\n\nMEDIA KIT\n6 CAVENDISH SQUARE LONDON W1G 0PD, UK\n\nNEWSLETTER\n\nGET OUR NEWS, EVENTS, OPPORTUNITIES AND SECRETS STRAIGHT TO YOUR INBOX\n\nSIGN UP\nEmail\nSubmit\n\nSOCIAL\n\nLinkedin-in\n \nTwitter\n \nInstagram\n \nMedium-m\n \nYoutube\nBuilt by WildPress\n*\n*\n*\n*\n*\n*\n*\n*\n*\n*\n*\n*\n*\n*\n*\nPRIVACY POLICY\nFCA REGULATIONS\nCODE OF CONDUCT\n\u00a9 BACKED LLP 2024"
+    }
+  ],
+  "submission_processes": {
+    "total_emails_found": [],
+    "total_forms_found": 8,
+    "submission_methods": [
+      {
+        "method": "Web Forms",
+        "details": "Found 8 forms across pages",
+        "form_count": 8
+      }
+    ],
+    "requirements_analysis": []
+  },
+  "contact_methods": [],
+  "application_requirements": [],
+  "form_details": []
+}

@@ -1,0 +1,71 @@
+{
+  "analysis_date": "2025-10-26T13:57:37.533764",
+  "vc_analyzed": "Backed VC",
+  "website": "https://backed.vc",
+  "analysis_summary": {},
+  "problems_encountered": [
+    "Website redirects all paths to home page - no dedicated contact/apply pages",
+    "Limited email addresses found on public pages",
+    "Forms are newsletter signup forms, not submission forms",
+    "No dedicated application process visible on website",
+    "Team page returns 404 error"
+  ],
+  "solutions_implemented": [
+    "Multi-strategy navigation with timeout fallbacks",
+    "Comprehensive page scanning (9 different potential paths)",
+    "Enhanced form field analysis with detailed metadata",
+    "Pattern matching for submission keywords",
+    "Social media link extraction for alternative contact methods",
+    "Contingency testing on alternative URL paths"
+  ],
+  "data_extraction_results": {
+    "investment_focus": {
+      "sectors": [
+        "AI"
+      ],
+      "geographies": [
+        "Europe",
+        "UK"
+      ],
+      "stages": "Not clearly specified on website"
+    },
+    "contact_information": {
+      "emails_found": 0,
+      "phone_numbers": 0,
+      "physical_address": "6 Cavendish Square London W1G 0PD, UK",
+      "social_media": {
+        "linkedin": "https://www.linkedin.com/company/backed-vc",
+        "twitter": "https://twitter.com/BackedVC",
+        "instagram": "https://www.instagram.com/backedhq/"
+      }
+    },
+    "submission_process": {
+      "web_forms": "Newsletter signup only (not for submissions)",
+      "dedicated_application_page": "None found",
+      "contact_method": "Social media appears to be primary contact method"
+    }
+  },
+  "form_analysis": {
+    "total_forms_found": 8,
+    "form_type": "Newsletter signup forms",
+    "form_fields": [
+      {
+        "field": "Email",
+        "type": "email",
+        "required": true,
+        "purpose": "Newsletter subscription"
+      }
+    ],
+    "submission_capability": "Limited - only newsletter signup",
+    "business_submission_process": "Not available through website forms"
+  },
+  "recommendations": [
+    "Use LinkedIn (https://www.linkedin.com/company/backed-vc) for direct outreach",
+    "Follow on Twitter (@BackedVC) and engage with content before pitching",
+    "Check their portfolio companies to understand investment thesis",
+    "Look for team member individual LinkedIn profiles for direct contact",
+    "Monitor their 'Our Stories' section for submission guidelines",
+    "Consider attending their events (mentioned 'OUR EVENTS' section)",
+    "Use newsletter signup to stay informed about opportunities"
+  ]
+}

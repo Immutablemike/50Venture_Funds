@@ -1,0 +1,91 @@
+{
+  "vc_name": "Backed VC",
+  "website": "https://backed.vc",
+  "timestamp": "2025-10-26T13:55:06.072585",
+  "investment_focus": {
+    "sectors": [
+      "ai"
+    ],
+    "stages": [],
+    "geographies": [
+      "europe",
+      "uk"
+    ],
+    "investment_amounts": [],
+    "key_criteria": []
+  },
+  "contact_info": {
+    "emails": [],
+    "phone_numbers": [],
+    "social_links": {
+      "linkedin": "https://www.linkedin.com/company/backed-vc",
+      "twitter": "https://twitter.com/BackedVC",
+      "instagram": "https://www.instagram.com/backedhq/"
+    },
+    "contact_pages": [],
+    "team_emails": []
+  },
+  "submission_analysis": {
+    "forms_on_main_page": [
+      {
+        "form_id": "main_page_form_0",
+        "action": null,
+        "method": "post",
+        "fields": [
+          {
+            "type": "hidden",
+            "name": "post_id",
+            "id": null,
+            "placeholder": null,
+            "required": false,
+            "value": "83"
+          },
+          {
+            "type": "hidden",
+            "name": "form_id",
+            "id": null,
+            "placeholder": null,
+            "required": false,
+            "value": "09b7c55"
+          },
+          {
+            "type": "hidden",
+            "name": "referer_title",
+            "id": null,
+            "placeholder": null,
+            "required": false,
+            "value": "Travizory: Redefining Border Security Worldwide - Backed.VC"
+          },
+          {
+            "type": "hidden",
+            "name": "queried_id",
+            "id": null,
+            "placeholder": null,
+            "required": false,
+            "value": "80210"
+          },
+          {
+            "type": "email",
+            "name": "form_fields[email]",
+            "id": "form-field-email",
+            "placeholder": "Email Address",
+            "required": true,
+            "value": null,
+            "label": "Email"
+          }
+        ],
+        "submit_buttons": [
+          "Submit"
+        ]
+      }
+    ],
+    "contact_page_forms": [],
+    "submission_emails": [],
+    "application_processes": [],
+    "form_field_details": []
+  },
+  "problems_encountered": [],
+  "contingencies_applied": [
+    "Navigation strategy 1 successful"
+  ]
+}

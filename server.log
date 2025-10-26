@@ -1,0 +1,15 @@
+INFO:     Started server process [61639]
+INFO:     Waiting for application startup.
+2025-10-26 13:46:45.305 | INFO     | src.vc_crawler.main:lifespan:16 - Starting VC Crawler service v0.1.0
+2025-10-26 13:46:45.305 | INFO     | src.vc_crawler.main:lifespan:17 - Configuration: {'vc_crawler_port': 8000, 'vc_crawler_host': '0.0.0.0', 'vc_crawler_log_level': 'INFO', 'vc_crawler_debug': False, 'crawler_delay_min': 1, 'crawler_delay_max': 3, 'crawler_timeout': 30, 'crawler_max_concurrent': 5, 'crawler_user_agent': 'Mozilla/5.0 (compatible; VCCrawler/1.0; +info@example.com)', 'redis_url': None, 'cache_ttl': 3600, 'http_proxy': None, 'https_proxy': None, 'rate_limit_requests_per_minute': 60, 'rate_limit_burst': 10, 'log_format': 'JSON', 'log_file': 'logs/vc-crawler.log', 'export_max_records': 1000, 'data_retention_days': 30}
+INFO:     Application startup complete.
+INFO:     Uvicorn running on http://0.0.0.0:8001 (Press CTRL+C to quit)
+INFO:     127.0.0.1:56861 - "GET /health HTTP/1.1" 200 OK
+2025-10-26 13:46:55.148 | INFO     | src.vc_crawler.crawler:get_vc_list:45 - Navigating to https://50vcs.super.site/
+INFO:     127.0.0.1:56865 - "GET /api/v1/vcs/list HTTP/1.1" 500 Internal Server Error
+2025-10-26 13:47:10.396 | INFO     | src.vc_crawler.crawler:get_vc_list:45 - Navigating to https://50vcs.super.site/
+INFO:     127.0.0.1:56877 - "GET /api/v1/vcs/list HTTP/1.1" 500 Internal Server Error
+INFO:     127.0.0.1:56894 - "GET /docs?id=6a86cb8e-98f2-4b88-92ba-f21ab24ab6e3&vscodeBrowserReqId=1761511644168 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56894 - "GET /openapi.json HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56898 - "GET / HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57243 - "GET /health HTTP/1.1" 200 OK

@@ -1,0 +1,40 @@
+version: '3.8'
+
+services:
+  vc-crawler:
+    build: .
+    ports:
+      - "8000:8000"
+    environment:
+      - VC_CRAWLER_PORT=8000
+      - VC_CRAWLER_HOST=0.0.0.0
+      - VC_CRAWLER_LOG_LEVEL=INFO
+      - CRAWLER_DELAY_MIN=1
+      - CRAWLER_DELAY_MAX=3
+      - CRAWLER_MAX_CONCURRENT=5
+    volumes:
+      - ./logs:/app/logs
+      - ./data:/app/data
+    restart: unless-stopped
+    healthcheck:
+      test: ["CMD", "curl", "-f", "http://localhost:8000/health"]
+      interval: 30s
+      timeout: 10s
+      retries: 3
+      start_period: 40s
+
+  redis:
+    image: redis:7-alpine
+    ports:
+      - "6379:6379"
+    volumes:
+      - redis_data:/data
+    restart: unless-stopped
+    healthcheck:
+      test: ["CMD", "redis-cli", "ping"]
+      interval: 30s
+      timeout: 10s
+      retries: 3
+
+volumes:
+  redis_data:
